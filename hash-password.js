@@ -1,0 +1,1 @@
+const bcrypt=require("bcryptjs");const p=process.argv[2];if(!p||p.length<12){console.error("Use a password with at least 12 characters");process.exit(1)}bcrypt.hash(p,12).then(h=>console.log(h));
